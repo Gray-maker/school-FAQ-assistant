@@ -1,0 +1,1078 @@
+[
+  {
+    "id": "SCH001",
+    "category": "School Information and Programmes",
+    "question": "What courses are offered under the School of Computer Science and Information Technology?",
+    "keywords": [
+      "what",
+      "courses",
+      "offered",
+      "under",
+      "school",
+      "computer",
+      "science",
+      "information"
+    ],
+    "response": "The School offers undergraduate and postgraduate computing programmes. Students should refer to the latest prospectus for the current list of programmes.",
+    "related_questions": []
+  },
+  {
+    "id": "SCH002",
+    "category": "School Information and Programmes",
+    "question": "How long does it take to complete a Bachelor of Science in Computer Science?",
+    "keywords": [
+      "long",
+      "does",
+      "take",
+      "complete",
+      "bachelor",
+      "science",
+      "computer",
+      "science"
+    ],
+    "response": "The Bachelor of Science in Computer Science normally takes four academic years of full-time study.",
+    "related_questions": []
+  },
+  {
+    "id": "SCH003",
+    "category": "School Information and Programmes",
+    "question": "How long does it take to complete a Bachelor of Science in Information Technology?",
+    "keywords": [
+      "long",
+      "does",
+      "take",
+      "complete",
+      "bachelor",
+      "science",
+      "information",
+      "technology"
+    ],
+    "response": "The Bachelor of Science in Information Technology normally takes four academic years of full-time study.",
+    "related_questions": []
+  },
+  {
+    "id": "SCH004",
+    "category": "School Information and Programmes",
+    "question": "What are the admission requirements for Computer Science?",
+    "keywords": [
+      "what",
+      "admission",
+      "requirements",
+      "computer",
+      "science"
+    ],
+    "response": "Applicants should satisfy the University's minimum admission requirements together with programme-specific requirements.",
+    "related_questions": []
+  },
+  {
+    "id": "SCH005",
+    "category": "School Information and Programmes",
+    "question": "What are the admission requirements for Information Technology?",
+    "keywords": [
+      "what",
+      "admission",
+      "requirements",
+      "information",
+      "technology"
+    ],
+    "response": "Applicants should satisfy the University's minimum admission requirements together with programme-specific requirements.",
+    "related_questions": []
+  },
+  {
+    "id": "SCH006",
+    "category": "School Information and Programmes",
+    "question": "Who is the Dean of the School of Computer Science and Information Technology?",
+    "keywords": [
+      "dean",
+      "school",
+      "computer",
+      "science",
+      "information",
+      "technology"
+    ],
+    "response": "Please consult the School office or official university website for the current Dean.",
+    "related_questions": []
+  },
+  {
+    "id": "SCH007",
+    "category": "School Information and Programmes",
+    "question": "How can I contact the School of Computer Science and Information Technology?",
+    "keywords": [
+      "contact",
+      "school",
+      "computer",
+      "science",
+      "information",
+      "technology"
+    ],
+    "response": "You may contact the School through its official email, telephone contacts, or by visiting the School office during working hours.",
+    "related_questions": []
+  },
+  {
+    "id": "SCH008",
+    "category": "School Information and Programmes",
+    "question": "Where is the School of Computer Science and Information Technology located?",
+    "keywords": [
+      "where",
+      "school",
+      "computer",
+      "science",
+      "information",
+      "technology",
+      "located"
+    ],
+    "response": "The School is located at the university's main campus. Consult campus maps or the administration office for directions.",
+    "related_questions": []
+  },
+  {
+    "id": "SCH009",
+    "category": "School Information and Programmes",
+    "question": "Can I change my course?",
+    "keywords": [
+      "change",
+      "course"
+    ],
+    "response": "Yes. Course changes are subject to university regulations, eligibility requirements, available vacancies and approval.",
+    "related_questions": []
+  },
+  {
+    "id": "SCH010",
+    "category": "School Information and Programmes",
+    "question": "Under what circumstances can I not change my course?",
+    "keywords": [
+      "under",
+      "what",
+      "circumstances",
+      "change",
+      "course"
+    ],
+    "response": "A course change may be declined if deadlines have passed, requirements are not met, there is no vacancy or regulations do not permit it.",
+    "related_questions": []
+  },
+  {
+    "id": "REG001",
+    "category": "Course Registration",
+    "question": "When does course registration begin?",
+    "keywords": [
+      "when",
+      "does",
+      "course",
+      "registration",
+      "begin"
+    ],
+    "response": "Registration dates are announced in the academic calendar and official notices.",
+    "related_questions": []
+  },
+  {
+    "id": "REG002",
+    "category": "Course Registration",
+    "question": "When does course registration close?",
+    "keywords": [
+      "when",
+      "does",
+      "course",
+      "registration",
+      "close"
+    ],
+    "response": "Registration closes on the published deadline.",
+    "related_questions": []
+  },
+  {
+    "id": "REG003",
+    "category": "Course Registration",
+    "question": "How do I register for my courses?",
+    "keywords": [
+      "register",
+      "courses"
+    ],
+    "response": "Log into the Student Portal, select your semester courses, verify them and submit your registration.",
+    "related_questions": []
+  },
+  {
+    "id": "REG004",
+    "category": "Course Registration",
+    "question": "What happens if I miss course registration?",
+    "keywords": [
+      "what",
+      "happens",
+      "miss",
+      "course",
+      "registration"
+    ],
+    "response": "Contact your Department immediately. Late registration may require approval or attract penalties.",
+    "related_questions": []
+  },
+  {
+    "id": "REG005",
+    "category": "Course Registration",
+    "question": "Can I add or drop a course after registration?",
+    "keywords": [
+      "drop",
+      "course",
+      "after",
+      "registration"
+    ],
+    "response": "Yes, during the official add/drop period and subject to approval.",
+    "related_questions": []
+  },
+  {
+    "id": "REG006",
+    "category": "Course Registration",
+    "question": "How do I confirm that my course registration was successful?",
+    "keywords": [
+      "confirm",
+      "that",
+      "course",
+      "registration",
+      "successful"
+    ],
+    "response": "Check your Student Portal and verify that all registered courses are displayed.",
+    "related_questions": []
+  },
+  {
+    "id": "REG007",
+    "category": "Course Registration",
+    "question": "What should I do if a registered course does not appear on my student portal?",
+    "keywords": [
+      "what",
+      "should",
+      "registered",
+      "course",
+      "does",
+      "appear",
+      "student",
+      "portal"
+    ],
+    "response": "Report the issue to your Department and ICT support with your registration details.",
+    "related_questions": []
+  },
+  {
+    "id": "REG008",
+    "category": "Course Registration",
+    "question": "Can I register for courses if I have fee arrears?",
+    "keywords": [
+      "register",
+      "courses",
+      "have",
+      "arrears"
+    ],
+    "response": "Registration may be limited depending on the University's fee policy.",
+    "related_questions": []
+  },
+  {
+    "id": "REG009",
+    "category": "Course Registration",
+    "question": "Can I register for a course after the registration deadline?",
+    "keywords": [
+      "register",
+      "course",
+      "after",
+      "registration",
+      "deadline"
+    ],
+    "response": "Late registration may be allowed only with the required approvals.",
+    "related_questions": []
+  },
+  {
+    "id": "REG010",
+    "category": "Course Registration",
+    "question": "Who should I contact if I have problems with course registration?",
+    "keywords": [
+      "should",
+      "contact",
+      "have",
+      "problems",
+      "with",
+      "course",
+      "registration"
+    ],
+    "response": "Contact your Department, School office or the Registrar (Academic Affairs).",
+    "related_questions": []
+  },
+  {
+    "id": "FIN001",
+    "category": "Fees and Finance",
+    "question": "How do I pay my school fees?",
+    "keywords": [
+      "school",
+      "fees"
+    ],
+    "response": "Pay using the University's approved payment methods and retain proof of payment.",
+    "related_questions": []
+  },
+  {
+    "id": "FIN002",
+    "category": "Fees and Finance",
+    "question": "How do I download my fee statement?",
+    "keywords": [
+      "download",
+      "statement"
+    ],
+    "response": "Log into the Student Portal and open the Finance section to download your fee statement.",
+    "related_questions": []
+  },
+  {
+    "id": "FIN003",
+    "category": "Fees and Finance",
+    "question": "How do I download my fee receipt?",
+    "keywords": [
+      "download",
+      "receipt"
+    ],
+    "response": "After payment is confirmed, download the receipt from the Student Portal if available.",
+    "related_questions": []
+  },
+  {
+    "id": "FIN004",
+    "category": "Fees and Finance",
+    "question": "Can I sit for examinations if I have fee arrears?",
+    "keywords": [
+      "examinations",
+      "have",
+      "arrears"
+    ],
+    "response": "Eligibility depends on the current University fee policy.",
+    "related_questions": []
+  },
+  {
+    "id": "FIN005",
+    "category": "Fees and Finance",
+    "question": "What percentage of school fees must be paid before sitting examinations?",
+    "keywords": [
+      "what",
+      "percentage",
+      "school",
+      "fees",
+      "must",
+      "paid",
+      "before",
+      "sitting"
+    ],
+    "response": "Students should meet the minimum fee payment requirement specified by the current University policy.",
+    "related_questions": []
+  },
+  {
+    "id": "FIN006",
+    "category": "Fees and Finance",
+    "question": "Who should I contact regarding fee-related issues?",
+    "keywords": [
+      "should",
+      "contact",
+      "regarding",
+      "fee-related",
+      "issues"
+    ],
+    "response": "Contact the Finance Office for assistance with fee matters.",
+    "related_questions": []
+  },
+  {
+    "id": "FIN007",
+    "category": "Fees and Finance",
+    "question": "How do I check my fee balance?",
+    "keywords": [
+      "check",
+      "balance"
+    ],
+    "response": "Your current fee balance can be viewed on the Student Portal or obtained from the Finance Office.",
+    "related_questions": []
+  },
+  {
+    "id": "FIN008",
+    "category": "Fees and Finance",
+    "question": "What happens if I do not clear my fees by the required deadline?",
+    "keywords": [
+      "what",
+      "happens",
+      "clear",
+      "fees",
+      "required",
+      "deadline"
+    ],
+    "response": "Outstanding fees may affect access to examinations, registration, results or other university services in accordance with university regulations.",
+    "related_questions": []
+  }
+    ,
+    {
+    "id": "EXM001",
+    "category": "Examinations and Academic Progress",
+    "question": "What are the requirements for a student to sit for end-of-semester examinations?",
+    "keywords": [
+      "what",
+      "requirements",
+      "student",
+      "end-of-semester",
+      "examinations"
+    ],
+    "response": "Students should satisfy registration, attendance, fee and other academic requirements as provided by university regulations.",
+    "related_questions": []
+  },
+  {
+    "id": "EXM002",
+    "category": "Examinations and Academic Progress",
+    "question": "What happens if I miss a Continuous Assessment Test (CAT)?",
+    "keywords": [
+      "what",
+      "happens",
+      "miss",
+      "continuous",
+      "assessment",
+      "test",
+      "(cat)"
+    ],
+    "response": "Inform your lecturer immediately. Any make-up assessment depends on departmental and university regulations.",
+    "related_questions": []
+  },
+  {
+    "id": "EXM003",
+    "category": "Examinations and Academic Progress",
+    "question": "What happens if I miss an end-of-semester examination?",
+    "keywords": [
+      "what",
+      "happens",
+      "miss",
+      "end-of-semester",
+      "examination"
+    ],
+    "response": "Report the matter promptly to your Department. Eligible students may apply for special consideration where applicable.",
+    "related_questions": []
+  },
+  {
+    "id": "EXM004",
+    "category": "Examinations and Academic Progress",
+    "question": "What is a supplementary examination?",
+    "keywords": [
+      "what",
+      "supplementary",
+      "examination"
+    ],
+    "response": "A supplementary examination is an assessment offered to eligible students under the university's academic regulations.",
+    "related_questions": []
+  },
+  {
+    "id": "EXM005",
+    "category": "Examinations and Academic Progress",
+    "question": "Who qualifies for a supplementary examination?",
+    "keywords": [
+      "qualifies",
+      "supplementary",
+      "examination"
+    ],
+    "response": "Eligibility is determined according to the current academic regulations and examination policies.",
+    "related_questions": []
+  },
+  {
+    "id": "EXM006",
+    "category": "Examinations and Academic Progress",
+    "question": "When are supplementary examinations conducted?",
+    "keywords": [
+      "when",
+      "supplementary",
+      "examinations",
+      "conducted"
+    ],
+    "response": "Supplementary examinations are scheduled after the main examination period according to the academic calendar.",
+    "related_questions": []
+  },
+  {
+    "id": "EXM007",
+    "category": "Examinations and Academic Progress",
+    "question": "How do I apply for a supplementary examination?",
+    "keywords": [
+      "apply",
+      "supplementary",
+      "examination"
+    ],
+    "response": "Submit the required application through your Department before the stated deadline.",
+    "related_questions": []
+  },
+  {
+    "id": "EXM008",
+    "category": "Examinations and Academic Progress",
+    "question": "What is a retake examination?",
+    "keywords": [
+      "what",
+      "retake",
+      "examination"
+    ],
+    "response": "A retake allows a student to repeat a failed course in accordance with university regulations.",
+    "related_questions": []
+  },
+  {
+    "id": "EXM009",
+    "category": "Examinations and Academic Progress",
+    "question": "How do I register for a retake course?",
+    "keywords": [
+      "register",
+      "retake",
+      "course"
+    ],
+    "response": "Register the retake during the official registration period after obtaining the necessary approvals.",
+    "related_questions": []
+  },
+  {
+    "id": "EXM010",
+    "category": "Examinations and Academic Progress",
+    "question": "What happens if I fail a supplementary examination?",
+    "keywords": [
+      "what",
+      "happens",
+      "fail",
+      "supplementary",
+      "examination"
+    ],
+    "response": "Your academic status will be determined according to the university's progression regulations.",
+    "related_questions": []
+  },
+  {
+    "id": "EXM011",
+    "category": "Examinations and Academic Progress",
+    "question": "What happens if I fail a retake examination?",
+    "keywords": [
+      "what",
+      "happens",
+      "fail",
+      "retake",
+      "examination"
+    ],
+    "response": "Further academic action will follow the applicable university regulations.",
+    "related_questions": []
+  },
+  {
+    "id": "EXM012",
+    "category": "Examinations and Academic Progress",
+    "question": "What does academic probation mean?",
+    "keywords": [
+      "what",
+      "does",
+      "academic",
+      "probation",
+      "mean"
+    ],
+    "response": "Academic probation is a period during which a student's academic performance is monitored after unsatisfactory performance.",
+    "related_questions": []
+  },
+  {
+    "id": "EXM013",
+    "category": "Examinations and Academic Progress",
+    "question": "Under what conditions can a student repeat a year?",
+    "keywords": [
+      "under",
+      "what",
+      "conditions",
+      "student",
+      "repeat",
+      "year"
+    ],
+    "response": "A student may repeat a year if permitted under the university's academic regulations.",
+    "related_questions": []
+  },
+  {
+    "id": "EXM014",
+    "category": "Examinations and Academic Progress",
+    "question": "What does 'gone for good' or 'discontinued' mean?",
+    "keywords": [
+      "what",
+      "does",
+      "gone",
+      "good",
+      "discontinued",
+      "mean"
+    ],
+    "response": "It indicates that a student is no longer permitted to continue the programme under the applicable regulations.",
+    "related_questions": []
+  },
+  {
+    "id": "EXM015",
+    "category": "Examinations and Academic Progress",
+    "question": "What happens if I do not satisfy the academic requirements of my programme?",
+    "keywords": [
+      "what",
+      "happens",
+      "satisfy",
+      "academic",
+      "requirements",
+      "programme"
+    ],
+    "response": "Your academic progression will be determined in accordance with university regulations.",
+    "related_questions": []
+  },
+  {
+    "id": "EXM016",
+    "category": "Examinations and Academic Progress",
+    "question": "How do I appeal my examination results?",
+    "keywords": [
+      "appeal",
+      "examination",
+      "results"
+    ],
+    "response": "Submit a written appeal through the Department within the specified timelines.",
+    "related_questions": []
+  },
+  {
+    "id": "DEF001",
+    "category": "Deferment and Readmission",
+    "question": "Can I defer my studies?",
+    "keywords": [
+      "defer",
+      "studies"
+    ],
+    "response": "Yes. Eligible students may apply for deferment following university procedures.",
+    "related_questions": []
+  },
+  {
+    "id": "DEF002",
+    "category": "Deferment and Readmission",
+    "question": "How do I apply for deferment?",
+    "keywords": [
+      "apply",
+      "deferment"
+    ],
+    "response": "Complete the required application and submit supporting documents through the appropriate office.",
+    "related_questions": []
+  },
+  {
+    "id": "DEF003",
+    "category": "Deferment and Readmission",
+    "question": "Who approves an application for deferment?",
+    "keywords": [
+      "approves",
+      "application",
+      "deferment"
+    ],
+    "response": "Applications are considered and approved by the relevant university authorities.",
+    "related_questions": []
+  },
+  {
+    "id": "DEF004",
+    "category": "Deferment and Readmission",
+    "question": "What are the valid reasons for deferment?",
+    "keywords": [
+      "what",
+      "valid",
+      "reasons",
+      "deferment"
+    ],
+    "response": "Valid reasons may include medical, financial or other exceptional circumstances subject to approval.",
+    "related_questions": []
+  },
+  {
+    "id": "DEF005",
+    "category": "Deferment and Readmission",
+    "question": "How do I get readmitted after deferment?",
+    "keywords": [
+      "readmitted",
+      "after",
+      "deferment"
+    ],
+    "response": "Apply for readmission before resuming your studies and follow the prescribed procedures.",
+    "related_questions": []
+  },
+  {
+    "id": "DEF006",
+    "category": "Deferment and Readmission",
+    "question": "Can I defer my studies in the middle of a semester?",
+    "keywords": [
+      "defer",
+      "studies",
+      "middle",
+      "semester"
+    ],
+    "response": "This may be allowed under exceptional circumstances and subject to university approval.",
+    "related_questions": []
+  },
+  {
+    "id": "ATT001",
+    "category": "Internal and External Attachment",
+    "question": "What is the difference between internal and external attachment?",
+    "keywords": [
+      "what",
+      "difference",
+      "between",
+      "internal",
+      "external",
+      "attachment"
+    ],
+    "response": "Internal attachment is organized within the university while external attachment is undertaken with an external organization.",
+    "related_questions": []
+  },
+  {
+    "id": "ATT002",
+    "category": "Internal and External Attachment",
+    "question": "When does internal attachment take place?",
+    "keywords": [
+      "when",
+      "does",
+      "internal",
+      "attachment",
+      "take",
+      "place"
+    ],
+    "response": "Internal attachment is scheduled according to the academic calendar.",
+    "related_questions": []
+  },
+  {
+    "id": "ATT003",
+    "category": "Internal and External Attachment",
+    "question": "When does external attachment take place?",
+    "keywords": [
+      "when",
+      "does",
+      "external",
+      "attachment",
+      "take",
+      "place"
+    ],
+    "response": "External attachment normally takes place during the approved attachment period.",
+    "related_questions": []
+  },
+  {
+    "id": "ATT004",
+    "category": "Internal and External Attachment",
+    "question": "How do I apply for internal attachment?",
+    "keywords": [
+      "apply",
+      "internal",
+      "attachment"
+    ],
+    "response": "Follow the application procedure communicated by the Department.",
+    "related_questions": []
+  },
+  {
+    "id": "ATT005",
+    "category": "Internal and External Attachment",
+    "question": "How do I apply for external attachment?",
+    "keywords": [
+      "apply",
+      "external",
+      "attachment"
+    ],
+    "response": "Secure a placement and complete the required departmental documentation.",
+    "related_questions": []
+  },
+  {
+    "id": "ATT006",
+    "category": "Internal and External Attachment",
+    "question": "How do I obtain an attachment introduction letter?",
+    "keywords": [
+      "obtain",
+      "attachment",
+      "introduction",
+      "letter"
+    ],
+    "response": "Request the letter from your Department before reporting to the attachment organization.",
+    "related_questions": []
+  }
+  , {
+    "id": "FYP001",
+    "category": "Final Year Project",
+    "question": "When does the final-year project begin?",
+    "keywords": [
+      "when",
+      "does",
+      "final-year",
+      "project",
+      "begin"
+    ],
+    "response": "The final-year project begins in the semester specified by the programme structure and academic calendar.",
+    "related_questions": []
+  },
+  {
+    "id": "FYP002",
+    "category": "Final Year Project",
+    "question": "How do I choose a project supervisor?",
+    "keywords": [
+      "choose",
+      "project",
+      "supervisor"
+    ],
+    "response": "Students are assigned or select supervisors according to departmental guidelines and supervisor availability.",
+    "related_questions": []
+  },
+  {
+    "id": "FYP003",
+    "category": "Final Year Project",
+    "question": "Can I change my project supervisor?",
+    "keywords": [
+      "change",
+      "project",
+      "supervisor"
+    ],
+    "response": "Yes. A change may be permitted with valid reasons and departmental approval.",
+    "related_questions": []
+  },
+  {
+    "id": "FYP004",
+    "category": "Final Year Project",
+    "question": "When are final-year project proposals submitted?",
+    "keywords": [
+      "when",
+      "final-year",
+      "project",
+      "proposals",
+      "submitted"
+    ],
+    "response": "Proposal submission dates are communicated by the Department each academic year.",
+    "related_questions": []
+  },
+  {
+    "id": "FYP005",
+    "category": "Final Year Project",
+    "question": "When are final-year project presentations conducted?",
+    "keywords": [
+      "when",
+      "final-year",
+      "project",
+      "presentations",
+      "conducted"
+    ],
+    "response": "Project presentations are scheduled by the Department and communicated in advance.",
+    "related_questions": []
+  },
+  {
+    "id": "FYP006",
+    "category": "Final Year Project",
+    "question": "What happens if I fail my final-year project?",
+    "keywords": [
+      "what",
+      "happens",
+      "fail",
+      "final-year",
+      "project"
+    ],
+    "response": "You may be required to repeat or resubmit the project according to university regulations.",
+    "related_questions": []
+  },
+  {
+    "id": "GRD001",
+    "category": "Graduation and Clearance",
+    "question": "What are the graduation requirements for students in the School of Computer Science and Information Technology?",
+    "keywords": [
+      "what",
+      "graduation",
+      "requirements",
+      "students",
+      "school",
+      "computer",
+      "science",
+      "information"
+    ],
+    "response": "Students must successfully complete all required courses, satisfy credit requirements, clear all university obligations and meet graduation regulations.",
+    "related_questions": []
+  },
+  {
+    "id": "GRD002",
+    "category": "Graduation and Clearance",
+    "question": "How do I apply for graduation?",
+    "keywords": [
+      "apply",
+      "graduation"
+    ],
+    "response": "Submit a graduation application through the prescribed university process before the stated deadline.",
+    "related_questions": []
+  },
+  {
+    "id": "GRD003",
+    "category": "Graduation and Clearance",
+    "question": "How do I know that I have qualified for graduation?",
+    "keywords": [
+      "know",
+      "that",
+      "have",
+      "qualified",
+      "graduation"
+    ],
+    "response": "Your academic records will be evaluated and qualified students will be included in the approved graduation list.",
+    "related_questions": []
+  },
+  {
+    "id": "GRD004",
+    "category": "Graduation and Clearance",
+    "question": "What documents are required for graduation clearance?",
+    "keywords": [
+      "what",
+      "documents",
+      "required",
+      "graduation",
+      "clearance"
+    ],
+    "response": "Students should complete all required clearance forms and provide any supporting documents requested by the University.",
+    "related_questions": []
+  },
+  {
+    "id": "GRD005",
+    "category": "Graduation and Clearance",
+    "question": "How do I apply for graduation clearance?",
+    "keywords": [
+      "apply",
+      "graduation",
+      "clearance"
+    ],
+    "response": "Complete the official clearance process through the relevant university offices before graduation.",
+    "related_questions": []
+  },
+  {
+    "id": "GRD006",
+    "category": "Graduation and Clearance",
+    "question": "How do I obtain my academic transcript?",
+    "keywords": [
+      "obtain",
+      "academic",
+      "transcript"
+    ],
+    "response": "Apply through the Registrar's office or the designated student service according to university procedures.",
+    "related_questions": []
+  },
+  {
+    "id": "GRD007",
+    "category": "Graduation and Clearance",
+    "question": "What happens if my name is missing from the graduation list?",
+    "keywords": [
+      "what",
+      "happens",
+      "name",
+      "missing",
+      "from",
+      "graduation",
+      "list"
+    ],
+    "response": "Report the matter immediately to your Department or the Registrar for verification and guidance.",
+    "related_questions": []
+  },
+  {
+    "id": "GRD008",
+    "category": "Graduation and Clearance",
+    "question": "How do I collect my degree certificate after graduation?",
+    "keywords": [
+      "collect",
+      "degree",
+      "certificate",
+      "after",
+      "graduation"
+    ],
+    "response": "Once certificates are ready, collect yours from the designated university office after completing all required clearance procedures.",
+    "related_questions": []
+  }
+  ,
+{
+    "id": "GEN001",
+    "category": "General Questions",
+    "question": "Who is my academic advisor?",
+    "keywords": [
+        "academic",
+        "advisor",
+        "mentor",
+        "lecturer"
+    ],
+    "response": "Every student is assigned an academic advisor by the Department. If you are unsure who your academic advisor is, please contact your Department Office or the Chair of Department for assistance.",
+    "related_questions": [
+        "Who should I contact if I have problems with course registration?"
+    ]
+},
+{
+    "id": "GEN002",
+    "category": "General Questions",
+    "question": "How do I request a recommendation letter?",
+    "keywords": [
+        "recommendation",
+        "letter",
+        "reference",
+        "request"
+    ],
+    "response": "Submit a formal request to your lecturer, project supervisor, academic advisor, or the Chair of Department. Include the purpose of the recommendation letter and allow sufficient processing time.",
+    "related_questions": [
+        "Who is my academic advisor?"
+    ]
+},
+{
+    "id": "GEN003",
+    "category": "General Questions",
+    "question": "Where do I report technical issues?",
+    "keywords": [
+        "technical",
+        "ict",
+        "support",
+        "portal",
+        "system"
+    ],
+    "response": "Technical issues affecting the Student Portal, university email, or other ICT services should be reported to the ICT Support Office or through the official university ICT help desk.",
+    "related_questions": [
+        "What should I do if a registered course does not appear on my student portal?"
+    ]
+},
+{
+    "id": "GEN004",
+    "category": "General Questions",
+    "question": "Who supervises attachment?",
+    "keywords": [
+        "attachment",
+        "supervisor",
+        "industry",
+        "academic"
+    ],
+    "response": "Students on attachment are normally supervised by both an industry supervisor at the host organization and an academic supervisor appointed by the Department.",
+    "related_questions": [
+        "How do I apply for external attachment?",
+        "How do I obtain an attachment introduction letter?"
+    ]
+},
+{
+    "id": "GEN005",
+    "category": "General Questions",
+    "question": "Where do I submit my attachment report?",
+    "keywords": [
+        "attachment",
+        "report",
+        "submit",
+        "department"
+    ],
+    "response": "Attachment reports should be submitted to the Department according to the guidelines and deadlines communicated by the Attachment Coordinator.",
+    "related_questions": [
+        "Who supervises attachment?"
+    ]
+},
+{
+    "id": "GEN006",
+    "category": "General Questions",
+    "question": "Can the university help me find an attachment?",
+    "keywords": [
+        "attachment",
+        "placement",
+        "internship",
+        "help"
+    ],
+    "response": "The University and the Department may share available attachment opportunities and recommend organizations. However, students are encouraged to actively search for suitable attachment placements.",
+    "related_questions": [
+        "How do I apply for external attachment?"
+    ]
+},
+{
+    "id": "GEN007",
+    "category": "General Questions",
+    "question": "Can I see the Dean today?",
+    "keywords": [
+        "dean",
+        "appointment",
+        "meeting",
+        "office"
+    ],
+    "response": "Meetings with the Dean are normally by appointment. Please contact the Dean's Office or the School Secretary to confirm availability and schedule a meeting.",
+    "related_questions": [
+        "Who is the Dean of the School of Computer Science and Information Technology?"
+    ]
+},
+{
+    "id": "GEN008",
+    "category": "General Questions",
+    "question": "Where is the Dean's office?",
+    "keywords": [
+        "dean",
+        "office",
+        "location",
+        "school"
+    ],
+    "response": "The Dean's Office is located within the School of Computer Science and Information Technology. Please ask at the School reception or administration office for directions if needed.",
+    "related_questions": [
+        "Can I see the Dean today?"
+    ]
+}
+]
